@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-google-genai
+duckduckgo-search
+python-dotenv
+ddgs
